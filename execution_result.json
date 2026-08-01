@@ -1,0 +1,4 @@
+{
+  "expected_nodes": ["A", "B", "C"],
+  "actual_completion_order": ["C", "B", "A"]
+}
